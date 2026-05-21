@@ -1,0 +1,4 @@
+bizedge-tests/node_modules/
+bizedge-tests/test-results/
+.DS_Store
+*.log
