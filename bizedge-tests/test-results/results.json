@@ -1,0 +1,2539 @@
+{
+  "config": {
+    "configFile": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\playwright.config.js",
+    "rootDir": "C:/Users/Delice/Downloads/bizedge-tests/bizedge-tests/tests",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 2
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/Delice/Downloads/bizedge-tests/bizedge-tests/test-results",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {
+          "actualWorkers": 2
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "C:/Users/Delice/Downloads/bizedge-tests/bizedge-tests/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "test-results/results.json"
+        }
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "test-results/html-report",
+          "open": "never"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.60.0",
+    "workers": 2,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "login.spec.js",
+      "file": "login.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "BizEdge Login",
+          "file": "login.spec.js",
+          "line": 17,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-L-01 | Login page loads correctly",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 22063,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "✔ TC-L-01 — Login form elements are visible\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-14T13:19:39.899Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "badc1754af1944f68b2b-9a660910d9b4741a0f2b",
+              "file": "login.spec.js",
+              "line": 32,
+              "column": 3
+            },
+            {
+              "title": "TC-L-02 | Successful login with valid credentials",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 26458,
+                      "error": {
+                        "message": "TimeoutError: page.goto: Timeout 20000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://apps.bizedgeapp.com/\", waiting until \"load\"\u001b[22m\n",
+                        "stack": "TimeoutError: page.goto: Timeout 20000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://apps.bizedgeapp.com/\", waiting until \"load\"\u001b[22m\n\n    at LoginPage.goto (C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\helpers\\authPages.js:31:21)\n    at fn (C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\login.spec.js:49:16)\n    at run (C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\login.spec.js:22:13)\n    at C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\login.spec.js:47:11",
+                        "location": {
+                          "file": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\helpers\\authPages.js",
+                          "column": 21,
+                          "line": 31
+                        },
+                        "snippet": "\u001b[90m   at \u001b[39mhelpers\\authPages.js:31\n\n\u001b[0m \u001b[90m 29 |\u001b[39m\n \u001b[90m 30 |\u001b[39m   \u001b[36masync\u001b[39m goto() {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 31 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mgoto(\u001b[32m'/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 32 |\u001b[39m     \u001b[90m// Some SPAs redirect /  →  /login, wait for either\u001b[39m\n \u001b[90m 33 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mwaitForURL(\u001b[35m/login|signin|auth/\u001b[39m\u001b[33m,\u001b[39m { timeout\u001b[33m:\u001b[39m \u001b[35m10\u001b[39m_000 })\u001b[33m.\u001b[39m\u001b[36mcatch\u001b[39m(() \u001b[33m=>\u001b[39m {})\u001b[33m;\u001b[39m\n \u001b[90m 34 |\u001b[39m   }\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\helpers\\authPages.js",
+                            "column": 21,
+                            "line": 31
+                          },
+                          "message": "TimeoutError: page.goto: Timeout 20000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://apps.bizedgeapp.com/\", waiting until \"load\"\u001b[22m\n\n\n\u001b[90m   at \u001b[39mhelpers\\authPages.js:31\n\n\u001b[0m \u001b[90m 29 |\u001b[39m\n \u001b[90m 30 |\u001b[39m   \u001b[36masync\u001b[39m goto() {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 31 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mgoto(\u001b[32m'/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 32 |\u001b[39m     \u001b[90m// Some SPAs redirect /  →  /login, wait for either\u001b[39m\n \u001b[90m 33 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mwaitForURL(\u001b[35m/login|signin|auth/\u001b[39m\u001b[33m,\u001b[39m { timeout\u001b[33m:\u001b[39m \u001b[35m10\u001b[39m_000 })\u001b[33m.\u001b[39m\u001b[36mcatch\u001b[39m(() \u001b[33m=>\u001b[39m {})\u001b[33m;\u001b[39m\n \u001b[90m 34 |\u001b[39m   }\u001b[0m\n\u001b[2m    at LoginPage.goto (C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\helpers\\authPages.js:31:21)\u001b[22m\n\u001b[2m    at fn (C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\login.spec.js:49:16)\u001b[22m\n\u001b[2m    at run (C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\login.spec.js:22:13)\u001b[22m\n\u001b[2m    at C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\login.spec.js:47:11\u001b[22m"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "\n────────────────────────────────────────────────────────────\n"
+                        },
+                        {
+                          "text": "  🔔  BIZEDGE TEST NOTIFICATION\n"
+                        },
+                        {
+                          "text": "────────────────────────────────────────────────────────────\n"
+                        },
+                        {
+                          "text": "  Suite    : BizEdge — Login Suite\n"
+                        },
+                        {
+                          "text": "  Status   : ❌ FAILURES DETECTED\n"
+                        },
+                        {
+                          "text": "  Passed   : 1\n"
+                        },
+                        {
+                          "text": "  Failed   : 1\n"
+                        },
+                        {
+                          "text": "  Duration : 50.39s\n"
+                        },
+                        {
+                          "text": "  Time     : 2026-05-14T13:20:30.268Z\n"
+                        },
+                        {
+                          "text": "\n  Failure Details:\n"
+                        },
+                        {
+                          "text": "  [1] TC-L-02: page.goto: Timeout 20000ms exceeded.\n"
+                        },
+                        {
+                          "text": "────────────────────────────────────────────────────────────\n\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-14T13:20:03.656Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\login-BizEdge-Login-TC-L-0-d0f41-ogin-with-valid-credentials-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\login-BizEdge-Login-TC-L-0-d0f41-ogin-with-valid-credentials-chromium\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\login-BizEdge-Login-TC-L-0-d0f41-ogin-with-valid-credentials-chromium\\error-context.md"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\login-BizEdge-Login-TC-L-0-d0f41-ogin-with-valid-credentials-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\helpers\\authPages.js",
+                        "column": 21,
+                        "line": 31
+                      }
+                    },
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 29397,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "✔ TC-L-02 — Logged in successfully, redirected to dashboard\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 1,
+                      "startTime": "2026-05-14T13:20:32.484Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\login-BizEdge-Login-TC-L-0-d0f41-ogin-with-valid-credentials-chromium-retry1\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "flaky"
+                }
+              ],
+              "id": "badc1754af1944f68b2b-635d556757c67b8c618c",
+              "file": "login.spec.js",
+              "line": 46,
+              "column": 3
+            },
+            {
+              "title": "TC-L-03 | Login fails with wrong password",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 26722,
+                      "error": {
+                        "message": "TimeoutError: page.goto: Timeout 20000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://apps.bizedgeapp.com/\", waiting until \"load\"\u001b[22m\n",
+                        "stack": "TimeoutError: page.goto: Timeout 20000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://apps.bizedgeapp.com/\", waiting until \"load\"\u001b[22m\n\n    at LoginPage.goto (C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\helpers\\authPages.js:31:21)\n    at fn (C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\login.spec.js:69:16)\n    at run (C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\login.spec.js:22:13)\n    at C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\login.spec.js:67:11",
+                        "location": {
+                          "file": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\helpers\\authPages.js",
+                          "column": 21,
+                          "line": 31
+                        },
+                        "snippet": "\u001b[90m   at \u001b[39mhelpers\\authPages.js:31\n\n\u001b[0m \u001b[90m 29 |\u001b[39m\n \u001b[90m 30 |\u001b[39m   \u001b[36masync\u001b[39m goto() {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 31 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mgoto(\u001b[32m'/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 32 |\u001b[39m     \u001b[90m// Some SPAs redirect /  →  /login, wait for either\u001b[39m\n \u001b[90m 33 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mwaitForURL(\u001b[35m/login|signin|auth/\u001b[39m\u001b[33m,\u001b[39m { timeout\u001b[33m:\u001b[39m \u001b[35m10\u001b[39m_000 })\u001b[33m.\u001b[39m\u001b[36mcatch\u001b[39m(() \u001b[33m=>\u001b[39m {})\u001b[33m;\u001b[39m\n \u001b[90m 34 |\u001b[39m   }\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\helpers\\authPages.js",
+                            "column": 21,
+                            "line": 31
+                          },
+                          "message": "TimeoutError: page.goto: Timeout 20000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://apps.bizedgeapp.com/\", waiting until \"load\"\u001b[22m\n\n\n\u001b[90m   at \u001b[39mhelpers\\authPages.js:31\n\n\u001b[0m \u001b[90m 29 |\u001b[39m\n \u001b[90m 30 |\u001b[39m   \u001b[36masync\u001b[39m goto() {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 31 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mgoto(\u001b[32m'/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 32 |\u001b[39m     \u001b[90m// Some SPAs redirect /  →  /login, wait for either\u001b[39m\n \u001b[90m 33 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mwaitForURL(\u001b[35m/login|signin|auth/\u001b[39m\u001b[33m,\u001b[39m { timeout\u001b[33m:\u001b[39m \u001b[35m10\u001b[39m_000 })\u001b[33m.\u001b[39m\u001b[36mcatch\u001b[39m(() \u001b[33m=>\u001b[39m {})\u001b[33m;\u001b[39m\n \u001b[90m 34 |\u001b[39m   }\u001b[0m\n\u001b[2m    at LoginPage.goto (C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\helpers\\authPages.js:31:21)\u001b[22m\n\u001b[2m    at fn (C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\login.spec.js:69:16)\u001b[22m\n\u001b[2m    at run (C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\login.spec.js:22:13)\u001b[22m\n\u001b[2m    at C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\login.spec.js:67:11\u001b[22m"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "\n────────────────────────────────────────────────────────────\n"
+                        },
+                        {
+                          "text": "  🔔  BIZEDGE TEST NOTIFICATION\n"
+                        },
+                        {
+                          "text": "────────────────────────────────────────────────────────────\n"
+                        },
+                        {
+                          "text": "  Suite    : BizEdge — Login Suite\n"
+                        },
+                        {
+                          "text": "  Status   : ❌ FAILURES DETECTED\n"
+                        },
+                        {
+                          "text": "  Passed   : 1\n"
+                        },
+                        {
+                          "text": "  Failed   : 1\n"
+                        },
+                        {
+                          "text": "  Duration : 57.60s\n"
+                        },
+                        {
+                          "text": "  Time     : 2026-05-14T13:21:30.060Z\n"
+                        },
+                        {
+                          "text": "\n  Failure Details:\n"
+                        },
+                        {
+                          "text": "  [1] TC-L-03: page.goto: Timeout 20000ms exceeded.\n"
+                        },
+                        {
+                          "text": "────────────────────────────────────────────────────────────\n\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-14T13:21:03.238Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\login-BizEdge-Login-TC-L-03-Login-fails-with-wrong-password-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\login-BizEdge-Login-TC-L-03-Login-fails-with-wrong-password-chromium\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\login-BizEdge-Login-TC-L-03-Login-fails-with-wrong-password-chromium\\error-context.md"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\login-BizEdge-Login-TC-L-03-Login-fails-with-wrong-password-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\helpers\\authPages.js",
+                        "column": 21,
+                        "line": 31
+                      }
+                    },
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 27828,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mfalse\u001b[39m",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mfalse\u001b[39m\n    at C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\login.spec.js:79:43\n    at run (C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\login.spec.js:22:7)\n    at C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\login.spec.js:67:5",
+                        "location": {
+                          "file": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\login.spec.js",
+                          "column": 43,
+                          "line": 79
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 77 |\u001b[39m       \u001b[90m// Either URL stayed or an error is shown\u001b[39m\n \u001b[90m 78 |\u001b[39m       \u001b[36mconst\u001b[39m errorVisible \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m lp\u001b[33m.\u001b[39merrorMsg\u001b[33m.\u001b[39mfirst()\u001b[33m.\u001b[39misVisible({ timeout\u001b[33m:\u001b[39m \u001b[35m5000\u001b[39m })\u001b[33m.\u001b[39m\u001b[36mcatch\u001b[39m(() \u001b[33m=>\u001b[39m \u001b[36mfalse\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 79 |\u001b[39m       expect(stillOnAuth \u001b[33m||\u001b[39m errorVisible)\u001b[33m.\u001b[39mtoBeTruthy()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                           \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 80 |\u001b[39m\n \u001b[90m 81 |\u001b[39m       console\u001b[33m.\u001b[39mlog(\u001b[32m'✔ TC-L-03 — Wrong password correctly rejected'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 82 |\u001b[39m     })\u001b[33m;\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\login.spec.js",
+                            "column": 43,
+                            "line": 79
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mfalse\u001b[39m\n\n\u001b[0m \u001b[90m 77 |\u001b[39m       \u001b[90m// Either URL stayed or an error is shown\u001b[39m\n \u001b[90m 78 |\u001b[39m       \u001b[36mconst\u001b[39m errorVisible \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m lp\u001b[33m.\u001b[39merrorMsg\u001b[33m.\u001b[39mfirst()\u001b[33m.\u001b[39misVisible({ timeout\u001b[33m:\u001b[39m \u001b[35m5000\u001b[39m })\u001b[33m.\u001b[39m\u001b[36mcatch\u001b[39m(() \u001b[33m=>\u001b[39m \u001b[36mfalse\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 79 |\u001b[39m       expect(stillOnAuth \u001b[33m||\u001b[39m errorVisible)\u001b[33m.\u001b[39mtoBeTruthy()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                           \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 80 |\u001b[39m\n \u001b[90m 81 |\u001b[39m       console\u001b[33m.\u001b[39mlog(\u001b[32m'✔ TC-L-03 — Wrong password correctly rejected'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 82 |\u001b[39m     })\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\login.spec.js:79:43\u001b[22m\n\u001b[2m    at run (C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\login.spec.js:22:7)\u001b[22m\n\u001b[2m    at C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\login.spec.js:67:5\u001b[22m"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "\n────────────────────────────────────────────────────────────\n"
+                        },
+                        {
+                          "text": "  🔔  BIZEDGE TEST NOTIFICATION\n"
+                        },
+                        {
+                          "text": "────────────────────────────────────────────────────────────\n"
+                        },
+                        {
+                          "text": "  Suite    : BizEdge — Login Suite\n"
+                        },
+                        {
+                          "text": "  Status   : ❌ FAILURES DETECTED\n"
+                        },
+                        {
+                          "text": "  Passed   : 0\n"
+                        },
+                        {
+                          "text": "  Failed   : 1\n"
+                        },
+                        {
+                          "text": "  Duration : 28.48s\n"
+                        },
+                        {
+                          "text": "  Time     : 2026-05-14T13:22:00.023Z\n"
+                        },
+                        {
+                          "text": "\n  Failure Details:\n"
+                        },
+                        {
+                          "text": "  [1] TC-L-03: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n"
+                        },
+                        {
+                          "text": "────────────────────────────────────────────────────────────\n\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 1,
+                      "startTime": "2026-05-14T13:21:31.550Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\login-BizEdge-Login-TC-L-03-Login-fails-with-wrong-password-chromium-retry1\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\login-BizEdge-Login-TC-L-03-Login-fails-with-wrong-password-chromium-retry1\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\login-BizEdge-Login-TC-L-03-Login-fails-with-wrong-password-chromium-retry1\\error-context.md"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\login-BizEdge-Login-TC-L-03-Login-fails-with-wrong-password-chromium-retry1\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\login-BizEdge-Login-TC-L-03-Login-fails-with-wrong-password-chromium-retry1\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\login.spec.js",
+                        "column": 43,
+                        "line": 79
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "badc1754af1944f68b2b-2e8fe6a63b5c571ac622",
+              "file": "login.spec.js",
+              "line": 66,
+              "column": 3
+            },
+            {
+              "title": "TC-L-04 | Login fails with empty email",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 7,
+                      "parallelIndex": 0,
+                      "status": "timedOut",
+                      "duration": 30476,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                        },
+                        {
+                          "location": {
+                            "file": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\login.spec.js",
+                            "column": 34,
+                            "line": 91
+                          },
+                          "message": "Error: locator.click: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: /log\\s*in|sign\\s*in|continue/i }).first()\u001b[22m\n\u001b[2m    - locator resolved to <button disabled type=\"submit\" class=\"space-x-2 inline-flex items-center justify-center whitespace-nowrap rounded-[8px] font-semibold ring-offset-background transition-all duration-200 outline-none focus:outline-none focus-visible:outline-none focus-visible:ring-0 focus-visible:ring-offset-0 active:outline-none disabled:cursor-not-allowed bg-bizedge-black-grey text-bizedge-black-darker border-0 cursor-not-allowed h-[48px] px-[20px] text-sm w-full\">…</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not enabled\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not enabled\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    23 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is not enabled\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n\n\n\u001b[0m \u001b[90m 89 |\u001b[39m       \u001b[36mawait\u001b[39m lp\u001b[33m.\u001b[39mgoto()\u001b[33m;\u001b[39m\n \u001b[90m 90 |\u001b[39m       \u001b[36mawait\u001b[39m lp\u001b[33m.\u001b[39mpasswordInput\u001b[33m.\u001b[39mfirst()\u001b[33m.\u001b[39mfill(\u001b[33mVALID_PASSWORD\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 91 |\u001b[39m       \u001b[36mawait\u001b[39m lp\u001b[33m.\u001b[39msubmitBtn\u001b[33m.\u001b[39mfirst()\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                  \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 92 |\u001b[39m       \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForTimeout(\u001b[35m1500\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 93 |\u001b[39m\n \u001b[90m 94 |\u001b[39m       \u001b[36mconst\u001b[39m url          \u001b[33m=\u001b[39m page\u001b[33m.\u001b[39murl()\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\login.spec.js:91:34\u001b[22m\n\u001b[2m    at run (C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\login.spec.js:22:7)\u001b[22m\n\u001b[2m    at C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\login.spec.js:87:5\u001b[22m"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "\n────────────────────────────────────────────────────────────\n"
+                        },
+                        {
+                          "text": "  🔔  BIZEDGE TEST NOTIFICATION\n"
+                        },
+                        {
+                          "text": "────────────────────────────────────────────────────────────\n"
+                        },
+                        {
+                          "text": "  Suite    : BizEdge — Login Suite\n"
+                        },
+                        {
+                          "text": "  Status   : ❌ FAILURES DETECTED\n"
+                        },
+                        {
+                          "text": "  Passed   : 0\n"
+                        },
+                        {
+                          "text": "  Failed   : 1\n"
+                        },
+                        {
+                          "text": "  Duration : 31.27s\n"
+                        },
+                        {
+                          "text": "  Time     : 2026-05-14T13:22:34.774Z\n"
+                        },
+                        {
+                          "text": "\n  Failure Details:\n"
+                        },
+                        {
+                          "text": "  [1] TC-L-04: locator.click: Test timeout of 30000ms exceeded.\n"
+                        },
+                        {
+                          "text": "────────────────────────────────────────────────────────────\n\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-14T13:22:03.522Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\login-BizEdge-Login-TC-L-04-Login-fails-with-empty-email-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\login-BizEdge-Login-TC-L-04-Login-fails-with-empty-email-chromium\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\login-BizEdge-Login-TC-L-04-Login-fails-with-empty-email-chromium\\error-context.md"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\login-BizEdge-Login-TC-L-04-Login-fails-with-empty-email-chromium\\error-context.md"
+                        }
+                      ]
+                    },
+                    {
+                      "workerIndex": 9,
+                      "parallelIndex": 0,
+                      "status": "timedOut",
+                      "duration": 31087,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                        },
+                        {
+                          "location": {
+                            "file": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\login.spec.js",
+                            "column": 34,
+                            "line": 91
+                          },
+                          "message": "Error: locator.click: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: /log\\s*in|sign\\s*in|continue/i }).first()\u001b[22m\n\u001b[2m    - locator resolved to <button disabled type=\"submit\" class=\"space-x-2 inline-flex items-center justify-center whitespace-nowrap rounded-[8px] font-semibold ring-offset-background transition-all duration-200 outline-none focus:outline-none focus-visible:outline-none focus-visible:ring-0 focus-visible:ring-offset-0 active:outline-none disabled:cursor-not-allowed bg-bizedge-black-grey text-bizedge-black-darker border-0 cursor-not-allowed h-[48px] px-[20px] text-sm w-full\">…</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not enabled\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not enabled\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    28 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is not enabled\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n\n\n\u001b[0m \u001b[90m 89 |\u001b[39m       \u001b[36mawait\u001b[39m lp\u001b[33m.\u001b[39mgoto()\u001b[33m;\u001b[39m\n \u001b[90m 90 |\u001b[39m       \u001b[36mawait\u001b[39m lp\u001b[33m.\u001b[39mpasswordInput\u001b[33m.\u001b[39mfirst()\u001b[33m.\u001b[39mfill(\u001b[33mVALID_PASSWORD\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 91 |\u001b[39m       \u001b[36mawait\u001b[39m lp\u001b[33m.\u001b[39msubmitBtn\u001b[33m.\u001b[39mfirst()\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                  \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 92 |\u001b[39m       \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForTimeout(\u001b[35m1500\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 93 |\u001b[39m\n \u001b[90m 94 |\u001b[39m       \u001b[36mconst\u001b[39m url          \u001b[33m=\u001b[39m page\u001b[33m.\u001b[39murl()\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\login.spec.js:91:34\u001b[22m\n\u001b[2m    at run (C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\login.spec.js:22:7)\u001b[22m\n\u001b[2m    at C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\login.spec.js:87:5\u001b[22m"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "\n────────────────────────────────────────────────────────────\n"
+                        },
+                        {
+                          "text": "  🔔  BIZEDGE TEST NOTIFICATION\n"
+                        },
+                        {
+                          "text": "────────────────────────────────────────────────────────────\n"
+                        },
+                        {
+                          "text": "  Suite    : BizEdge — Login Suite\n"
+                        },
+                        {
+                          "text": "  Status   : ❌ FAILURES DETECTED\n"
+                        },
+                        {
+                          "text": "  Passed   : 0\n"
+                        },
+                        {
+                          "text": "  Failed   : 1\n"
+                        },
+                        {
+                          "text": "  Duration : 31.79s\n"
+                        },
+                        {
+                          "text": "  Time     : 2026-05-14T13:23:09.454Z\n"
+                        },
+                        {
+                          "text": "\n  Failure Details:\n"
+                        },
+                        {
+                          "text": "  [1] TC-L-04: locator.click: Test timeout of 30000ms exceeded.\n"
+                        },
+                        {
+                          "text": "────────────────────────────────────────────────────────────\n\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 1,
+                      "startTime": "2026-05-14T13:22:37.694Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\login-BizEdge-Login-TC-L-04-Login-fails-with-empty-email-chromium-retry1\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\login-BizEdge-Login-TC-L-04-Login-fails-with-empty-email-chromium-retry1\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\login-BizEdge-Login-TC-L-04-Login-fails-with-empty-email-chromium-retry1\\error-context.md"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\login-BizEdge-Login-TC-L-04-Login-fails-with-empty-email-chromium-retry1\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\login-BizEdge-Login-TC-L-04-Login-fails-with-empty-email-chromium-retry1\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "badc1754af1944f68b2b-6d861fe44243604db5c5",
+              "file": "login.spec.js",
+              "line": 86,
+              "column": 3
+            },
+            {
+              "title": "TC-L-05 | Login fails with empty password",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 11,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 25316,
+                      "error": {
+                        "message": "TimeoutError: page.goto: Timeout 20000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://apps.bizedgeapp.com/\", waiting until \"load\"\u001b[22m\n",
+                        "stack": "TimeoutError: page.goto: Timeout 20000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://apps.bizedgeapp.com/\", waiting until \"load\"\u001b[22m\n\n    at LoginPage.goto (C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\helpers\\authPages.js:31:21)\n    at fn (C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\login.spec.js:111:16)\n    at run (C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\login.spec.js:22:13)\n    at C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\login.spec.js:109:11",
+                        "location": {
+                          "file": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\helpers\\authPages.js",
+                          "column": 21,
+                          "line": 31
+                        },
+                        "snippet": "\u001b[90m   at \u001b[39mhelpers\\authPages.js:31\n\n\u001b[0m \u001b[90m 29 |\u001b[39m\n \u001b[90m 30 |\u001b[39m   \u001b[36masync\u001b[39m goto() {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 31 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mgoto(\u001b[32m'/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 32 |\u001b[39m     \u001b[90m// Some SPAs redirect /  →  /login, wait for either\u001b[39m\n \u001b[90m 33 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mwaitForURL(\u001b[35m/login|signin|auth/\u001b[39m\u001b[33m,\u001b[39m { timeout\u001b[33m:\u001b[39m \u001b[35m10\u001b[39m_000 })\u001b[33m.\u001b[39m\u001b[36mcatch\u001b[39m(() \u001b[33m=>\u001b[39m {})\u001b[33m;\u001b[39m\n \u001b[90m 34 |\u001b[39m   }\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\helpers\\authPages.js",
+                            "column": 21,
+                            "line": 31
+                          },
+                          "message": "TimeoutError: page.goto: Timeout 20000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://apps.bizedgeapp.com/\", waiting until \"load\"\u001b[22m\n\n\n\u001b[90m   at \u001b[39mhelpers\\authPages.js:31\n\n\u001b[0m \u001b[90m 29 |\u001b[39m\n \u001b[90m 30 |\u001b[39m   \u001b[36masync\u001b[39m goto() {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 31 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mgoto(\u001b[32m'/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 32 |\u001b[39m     \u001b[90m// Some SPAs redirect /  →  /login, wait for either\u001b[39m\n \u001b[90m 33 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mwaitForURL(\u001b[35m/login|signin|auth/\u001b[39m\u001b[33m,\u001b[39m { timeout\u001b[33m:\u001b[39m \u001b[35m10\u001b[39m_000 })\u001b[33m.\u001b[39m\u001b[36mcatch\u001b[39m(() \u001b[33m=>\u001b[39m {})\u001b[33m;\u001b[39m\n \u001b[90m 34 |\u001b[39m   }\u001b[0m\n\u001b[2m    at LoginPage.goto (C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\helpers\\authPages.js:31:21)\u001b[22m\n\u001b[2m    at fn (C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\login.spec.js:111:16)\u001b[22m\n\u001b[2m    at run (C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\login.spec.js:22:13)\u001b[22m\n\u001b[2m    at C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\login.spec.js:109:11\u001b[22m"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "\n────────────────────────────────────────────────────────────\n"
+                        },
+                        {
+                          "text": "  🔔  BIZEDGE TEST NOTIFICATION\n"
+                        },
+                        {
+                          "text": "────────────────────────────────────────────────────────────\n"
+                        },
+                        {
+                          "text": "  Suite    : BizEdge — Login Suite\n"
+                        },
+                        {
+                          "text": "  Status   : ❌ FAILURES DETECTED\n"
+                        },
+                        {
+                          "text": "  Passed   : 0\n"
+                        },
+                        {
+                          "text": "  Failed   : 1\n"
+                        },
+                        {
+                          "text": "  Duration : 25.98s\n"
+                        },
+                        {
+                          "text": "  Time     : 2026-05-14T13:23:38.305Z\n"
+                        },
+                        {
+                          "text": "\n  Failure Details:\n"
+                        },
+                        {
+                          "text": "  [1] TC-L-05: page.goto: Timeout 20000ms exceeded.\n"
+                        },
+                        {
+                          "text": "────────────────────────────────────────────────────────────\n\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-14T13:23:12.335Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\login-BizEdge-Login-TC-L-05-Login-fails-with-empty-password-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\login-BizEdge-Login-TC-L-05-Login-fails-with-empty-password-chromium\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\login-BizEdge-Login-TC-L-05-Login-fails-with-empty-password-chromium\\error-context.md"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\login-BizEdge-Login-TC-L-05-Login-fails-with-empty-password-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\helpers\\authPages.js",
+                        "column": 21,
+                        "line": 31
+                      }
+                    },
+                    {
+                      "workerIndex": 12,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 24135,
+                      "error": {
+                        "message": "TimeoutError: page.goto: Timeout 20000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://apps.bizedgeapp.com/\", waiting until \"load\"\u001b[22m\n",
+                        "stack": "TimeoutError: page.goto: Timeout 20000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://apps.bizedgeapp.com/\", waiting until \"load\"\u001b[22m\n\n    at LoginPage.goto (C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\helpers\\authPages.js:31:21)\n    at fn (C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\login.spec.js:111:16)\n    at run (C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\login.spec.js:22:13)\n    at C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\login.spec.js:109:11",
+                        "location": {
+                          "file": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\helpers\\authPages.js",
+                          "column": 21,
+                          "line": 31
+                        },
+                        "snippet": "\u001b[90m   at \u001b[39mhelpers\\authPages.js:31\n\n\u001b[0m \u001b[90m 29 |\u001b[39m\n \u001b[90m 30 |\u001b[39m   \u001b[36masync\u001b[39m goto() {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 31 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mgoto(\u001b[32m'/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 32 |\u001b[39m     \u001b[90m// Some SPAs redirect /  →  /login, wait for either\u001b[39m\n \u001b[90m 33 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mwaitForURL(\u001b[35m/login|signin|auth/\u001b[39m\u001b[33m,\u001b[39m { timeout\u001b[33m:\u001b[39m \u001b[35m10\u001b[39m_000 })\u001b[33m.\u001b[39m\u001b[36mcatch\u001b[39m(() \u001b[33m=>\u001b[39m {})\u001b[33m;\u001b[39m\n \u001b[90m 34 |\u001b[39m   }\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\helpers\\authPages.js",
+                            "column": 21,
+                            "line": 31
+                          },
+                          "message": "TimeoutError: page.goto: Timeout 20000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://apps.bizedgeapp.com/\", waiting until \"load\"\u001b[22m\n\n\n\u001b[90m   at \u001b[39mhelpers\\authPages.js:31\n\n\u001b[0m \u001b[90m 29 |\u001b[39m\n \u001b[90m 30 |\u001b[39m   \u001b[36masync\u001b[39m goto() {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 31 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mgoto(\u001b[32m'/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 32 |\u001b[39m     \u001b[90m// Some SPAs redirect /  →  /login, wait for either\u001b[39m\n \u001b[90m 33 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mwaitForURL(\u001b[35m/login|signin|auth/\u001b[39m\u001b[33m,\u001b[39m { timeout\u001b[33m:\u001b[39m \u001b[35m10\u001b[39m_000 })\u001b[33m.\u001b[39m\u001b[36mcatch\u001b[39m(() \u001b[33m=>\u001b[39m {})\u001b[33m;\u001b[39m\n \u001b[90m 34 |\u001b[39m   }\u001b[0m\n\u001b[2m    at LoginPage.goto (C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\helpers\\authPages.js:31:21)\u001b[22m\n\u001b[2m    at fn (C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\login.spec.js:111:16)\u001b[22m\n\u001b[2m    at run (C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\login.spec.js:22:13)\u001b[22m\n\u001b[2m    at C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\login.spec.js:109:11\u001b[22m"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "\n────────────────────────────────────────────────────────────\n"
+                        },
+                        {
+                          "text": "  🔔  BIZEDGE TEST NOTIFICATION\n"
+                        },
+                        {
+                          "text": "────────────────────────────────────────────────────────────\n"
+                        },
+                        {
+                          "text": "  Suite    : BizEdge — Login Suite\n"
+                        },
+                        {
+                          "text": "  Status   : ❌ FAILURES DETECTED\n"
+                        },
+                        {
+                          "text": "  Passed   : 0\n"
+                        },
+                        {
+                          "text": "  Failed   : 1\n"
+                        },
+                        {
+                          "text": "  Duration : 24.72s\n"
+                        },
+                        {
+                          "text": "  Time     : 2026-05-14T13:24:04.405Z\n"
+                        },
+                        {
+                          "text": "\n  Failure Details:\n"
+                        },
+                        {
+                          "text": "  [1] TC-L-05: page.goto: Timeout 20000ms exceeded.\n"
+                        },
+                        {
+                          "text": "────────────────────────────────────────────────────────────\n\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 1,
+                      "startTime": "2026-05-14T13:23:39.708Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\login-BizEdge-Login-TC-L-05-Login-fails-with-empty-password-chromium-retry1\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\login-BizEdge-Login-TC-L-05-Login-fails-with-empty-password-chromium-retry1\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\login-BizEdge-Login-TC-L-05-Login-fails-with-empty-password-chromium-retry1\\error-context.md"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\login-BizEdge-Login-TC-L-05-Login-fails-with-empty-password-chromium-retry1\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\login-BizEdge-Login-TC-L-05-Login-fails-with-empty-password-chromium-retry1\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\helpers\\authPages.js",
+                        "column": 21,
+                        "line": 31
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "badc1754af1944f68b2b-1c41e64c7a20ee7217ae",
+              "file": "login.spec.js",
+              "line": 108,
+              "column": 3
+            },
+            {
+              "title": "TC-L-06 | Login fails with malformed email",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 14,
+                      "parallelIndex": 0,
+                      "status": "timedOut",
+                      "duration": 30705,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                        },
+                        {
+                          "location": {
+                            "file": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\helpers\\authPages.js",
+                            "column": 26,
+                            "line": 39
+                          },
+                          "message": "Error: locator.click: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: /log\\s*in|sign\\s*in|continue/i })\u001b[22m\n\u001b[2m    - locator resolved to <button disabled type=\"submit\" class=\"space-x-2 inline-flex items-center justify-center whitespace-nowrap rounded-[8px] font-semibold ring-offset-background transition-all duration-200 outline-none focus:outline-none focus-visible:outline-none focus-visible:ring-0 focus-visible:ring-offset-0 active:outline-none disabled:cursor-not-allowed bg-bizedge-black-grey text-bizedge-black-darker border-0 cursor-not-allowed h-[48px] px-[20px] text-sm w-full\">…</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not enabled\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not enabled\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    23 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is not enabled\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n\n\n\u001b[90m   at \u001b[39mhelpers\\authPages.js:39\n\n\u001b[0m \u001b[90m 37 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39memailInput\u001b[33m.\u001b[39mfill(email)\u001b[33m;\u001b[39m\n \u001b[90m 38 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpasswordInput\u001b[33m.\u001b[39mfill(password)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 39 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39msubmitBtn\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                          \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 40 |\u001b[39m   }\n \u001b[90m 41 |\u001b[39m }\n \u001b[90m 42 |\u001b[39m\u001b[0m\n\u001b[2m    at LoginPage.login (C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\helpers\\authPages.js:39:26)\u001b[22m\n\u001b[2m    at C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\login.spec.js:130:7\u001b[22m\n\u001b[2m    at run (C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\login.spec.js:22:7)\u001b[22m\n\u001b[2m    at C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\login.spec.js:127:5\u001b[22m"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "\n────────────────────────────────────────────────────────────\n"
+                        },
+                        {
+                          "text": "  🔔  BIZEDGE TEST NOTIFICATION\n"
+                        },
+                        {
+                          "text": "────────────────────────────────────────────────────────────\n"
+                        },
+                        {
+                          "text": "  Suite    : BizEdge — Login Suite\n"
+                        },
+                        {
+                          "text": "  Status   : ❌ FAILURES DETECTED\n"
+                        },
+                        {
+                          "text": "  Passed   : 0\n"
+                        },
+                        {
+                          "text": "  Failed   : 1\n"
+                        },
+                        {
+                          "text": "  Duration : 31.19s\n"
+                        },
+                        {
+                          "text": "  Time     : 2026-05-14T13:24:37.292Z\n"
+                        },
+                        {
+                          "text": "\n  Failure Details:\n"
+                        },
+                        {
+                          "text": "  [1] TC-L-06: locator.click: Test timeout of 30000ms exceeded.\n"
+                        },
+                        {
+                          "text": "────────────────────────────────────────────────────────────\n\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-14T13:24:06.110Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\login-BizEdge-Login-TC-L-06-Login-fails-with-malformed-email-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\login-BizEdge-Login-TC-L-06-Login-fails-with-malformed-email-chromium\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\login-BizEdge-Login-TC-L-06-Login-fails-with-malformed-email-chromium\\error-context.md"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\login-BizEdge-Login-TC-L-06-Login-fails-with-malformed-email-chromium\\error-context.md"
+                        }
+                      ]
+                    },
+                    {
+                      "workerIndex": 16,
+                      "parallelIndex": 0,
+                      "status": "timedOut",
+                      "duration": 31192,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                        },
+                        {
+                          "location": {
+                            "file": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\helpers\\authPages.js",
+                            "column": 26,
+                            "line": 39
+                          },
+                          "message": "Error: locator.click: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: /log\\s*in|sign\\s*in|continue/i })\u001b[22m\n\u001b[2m    - locator resolved to <button disabled type=\"submit\" class=\"space-x-2 inline-flex items-center justify-center whitespace-nowrap rounded-[8px] font-semibold ring-offset-background transition-all duration-200 outline-none focus:outline-none focus-visible:outline-none focus-visible:ring-0 focus-visible:ring-offset-0 active:outline-none disabled:cursor-not-allowed bg-bizedge-black-grey text-bizedge-black-darker border-0 cursor-not-allowed h-[48px] px-[20px] text-sm w-full\">…</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not enabled\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not enabled\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    26 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is not enabled\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n\n\n\u001b[90m   at \u001b[39mhelpers\\authPages.js:39\n\n\u001b[0m \u001b[90m 37 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39memailInput\u001b[33m.\u001b[39mfill(email)\u001b[33m;\u001b[39m\n \u001b[90m 38 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpasswordInput\u001b[33m.\u001b[39mfill(password)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 39 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39msubmitBtn\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                          \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 40 |\u001b[39m   }\n \u001b[90m 41 |\u001b[39m }\n \u001b[90m 42 |\u001b[39m\u001b[0m\n\u001b[2m    at LoginPage.login (C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\helpers\\authPages.js:39:26)\u001b[22m\n\u001b[2m    at C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\login.spec.js:130:7\u001b[22m\n\u001b[2m    at run (C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\login.spec.js:22:7)\u001b[22m\n\u001b[2m    at C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\login.spec.js:127:5\u001b[22m"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "\n────────────────────────────────────────────────────────────\n"
+                        },
+                        {
+                          "text": "  🔔  BIZEDGE TEST NOTIFICATION\n"
+                        },
+                        {
+                          "text": "────────────────────────────────────────────────────────────\n"
+                        },
+                        {
+                          "text": "  Suite    : BizEdge — Login Suite\n"
+                        },
+                        {
+                          "text": "  Status   : ❌ FAILURES DETECTED\n"
+                        },
+                        {
+                          "text": "  Passed   : 0\n"
+                        },
+                        {
+                          "text": "  Failed   : 1\n"
+                        },
+                        {
+                          "text": "  Duration : 31.90s\n"
+                        },
+                        {
+                          "text": "  Time     : 2026-05-14T13:25:10.549Z\n"
+                        },
+                        {
+                          "text": "\n  Failure Details:\n"
+                        },
+                        {
+                          "text": "  [1] TC-L-06: locator.click: Test timeout of 30000ms exceeded.\n"
+                        },
+                        {
+                          "text": "────────────────────────────────────────────────────────────\n\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 1,
+                      "startTime": "2026-05-14T13:24:38.658Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\login-BizEdge-Login-TC-L-06-Login-fails-with-malformed-email-chromium-retry1\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\login-BizEdge-Login-TC-L-06-Login-fails-with-malformed-email-chromium-retry1\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\login-BizEdge-Login-TC-L-06-Login-fails-with-malformed-email-chromium-retry1\\error-context.md"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\login-BizEdge-Login-TC-L-06-Login-fails-with-malformed-email-chromium-retry1\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\login-BizEdge-Login-TC-L-06-Login-fails-with-malformed-email-chromium-retry1\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "badc1754af1944f68b2b-2b7b9179de4cc0703db5",
+              "file": "login.spec.js",
+              "line": 126,
+              "column": 3
+            },
+            {
+              "title": "TC-L-07 | Sign-up link is present on login page",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 18,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 24758,
+                      "error": {
+                        "message": "TimeoutError: page.goto: Timeout 20000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://apps.bizedgeapp.com/\", waiting until \"load\"\u001b[22m\n",
+                        "stack": "TimeoutError: page.goto: Timeout 20000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://apps.bizedgeapp.com/\", waiting until \"load\"\u001b[22m\n\n    at LoginPage.goto (C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\helpers\\authPages.js:31:21)\n    at fn (C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\login.spec.js:150:16)\n    at run (C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\login.spec.js:22:13)\n    at C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\login.spec.js:148:11",
+                        "location": {
+                          "file": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\helpers\\authPages.js",
+                          "column": 21,
+                          "line": 31
+                        },
+                        "snippet": "\u001b[90m   at \u001b[39mhelpers\\authPages.js:31\n\n\u001b[0m \u001b[90m 29 |\u001b[39m\n \u001b[90m 30 |\u001b[39m   \u001b[36masync\u001b[39m goto() {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 31 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mgoto(\u001b[32m'/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 32 |\u001b[39m     \u001b[90m// Some SPAs redirect /  →  /login, wait for either\u001b[39m\n \u001b[90m 33 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mwaitForURL(\u001b[35m/login|signin|auth/\u001b[39m\u001b[33m,\u001b[39m { timeout\u001b[33m:\u001b[39m \u001b[35m10\u001b[39m_000 })\u001b[33m.\u001b[39m\u001b[36mcatch\u001b[39m(() \u001b[33m=>\u001b[39m {})\u001b[33m;\u001b[39m\n \u001b[90m 34 |\u001b[39m   }\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\helpers\\authPages.js",
+                            "column": 21,
+                            "line": 31
+                          },
+                          "message": "TimeoutError: page.goto: Timeout 20000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://apps.bizedgeapp.com/\", waiting until \"load\"\u001b[22m\n\n\n\u001b[90m   at \u001b[39mhelpers\\authPages.js:31\n\n\u001b[0m \u001b[90m 29 |\u001b[39m\n \u001b[90m 30 |\u001b[39m   \u001b[36masync\u001b[39m goto() {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 31 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mgoto(\u001b[32m'/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 32 |\u001b[39m     \u001b[90m// Some SPAs redirect /  →  /login, wait for either\u001b[39m\n \u001b[90m 33 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mwaitForURL(\u001b[35m/login|signin|auth/\u001b[39m\u001b[33m,\u001b[39m { timeout\u001b[33m:\u001b[39m \u001b[35m10\u001b[39m_000 })\u001b[33m.\u001b[39m\u001b[36mcatch\u001b[39m(() \u001b[33m=>\u001b[39m {})\u001b[33m;\u001b[39m\n \u001b[90m 34 |\u001b[39m   }\u001b[0m\n\u001b[2m    at LoginPage.goto (C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\helpers\\authPages.js:31:21)\u001b[22m\n\u001b[2m    at fn (C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\login.spec.js:150:16)\u001b[22m\n\u001b[2m    at run (C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\login.spec.js:22:13)\u001b[22m\n\u001b[2m    at C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\login.spec.js:148:11\u001b[22m"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "\n────────────────────────────────────────────────────────────\n"
+                        },
+                        {
+                          "text": "  🔔  BIZEDGE TEST NOTIFICATION\n"
+                        },
+                        {
+                          "text": "────────────────────────────────────────────────────────────\n"
+                        },
+                        {
+                          "text": "  Suite    : BizEdge — Login Suite\n"
+                        },
+                        {
+                          "text": "  Status   : ❌ FAILURES DETECTED\n"
+                        },
+                        {
+                          "text": "  Passed   : 0\n"
+                        },
+                        {
+                          "text": "  Failed   : 1\n"
+                        },
+                        {
+                          "text": "  Duration : 25.46s\n"
+                        },
+                        {
+                          "text": "  Time     : 2026-05-14T13:25:38.692Z\n"
+                        },
+                        {
+                          "text": "\n  Failure Details:\n"
+                        },
+                        {
+                          "text": "  [1] TC-L-07: page.goto: Timeout 20000ms exceeded.\n"
+                        },
+                        {
+                          "text": "────────────────────────────────────────────────────────────\n\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-14T13:25:13.249Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\login-BizEdge-Login-TC-L-0-39f57-nk-is-present-on-login-page-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\login-BizEdge-Login-TC-L-0-39f57-nk-is-present-on-login-page-chromium\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\login-BizEdge-Login-TC-L-0-39f57-nk-is-present-on-login-page-chromium\\error-context.md"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\login-BizEdge-Login-TC-L-0-39f57-nk-is-present-on-login-page-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\helpers\\authPages.js",
+                        "column": 21,
+                        "line": 31
+                      }
+                    },
+                    {
+                      "workerIndex": 20,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 19412,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "✔ TC-L-07 — Sign-up link visible on login page\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 1,
+                      "startTime": "2026-05-14T13:25:40.059Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\login-BizEdge-Login-TC-L-0-39f57-nk-is-present-on-login-page-chromium-retry1\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "flaky"
+                }
+              ],
+              "id": "badc1754af1944f68b2b-f793bb1c0008b656bda8",
+              "file": "login.spec.js",
+              "line": 147,
+              "column": 3
+            },
+            {
+              "title": "TC-L-08 | Forgot password link is present",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 20,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 22858,
+                      "error": {
+                        "message": "TimeoutError: page.goto: Timeout 20000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://apps.bizedgeapp.com/\", waiting until \"load\"\u001b[22m\n",
+                        "stack": "TimeoutError: page.goto: Timeout 20000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://apps.bizedgeapp.com/\", waiting until \"load\"\u001b[22m\n\n    at LoginPage.goto (C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\helpers\\authPages.js:31:21)\n    at fn (C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\login.spec.js:160:16)\n    at run (C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\login.spec.js:22:13)\n    at C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\login.spec.js:158:11",
+                        "location": {
+                          "file": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\helpers\\authPages.js",
+                          "column": 21,
+                          "line": 31
+                        },
+                        "snippet": "\u001b[90m   at \u001b[39mhelpers\\authPages.js:31\n\n\u001b[0m \u001b[90m 29 |\u001b[39m\n \u001b[90m 30 |\u001b[39m   \u001b[36masync\u001b[39m goto() {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 31 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mgoto(\u001b[32m'/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 32 |\u001b[39m     \u001b[90m// Some SPAs redirect /  →  /login, wait for either\u001b[39m\n \u001b[90m 33 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mwaitForURL(\u001b[35m/login|signin|auth/\u001b[39m\u001b[33m,\u001b[39m { timeout\u001b[33m:\u001b[39m \u001b[35m10\u001b[39m_000 })\u001b[33m.\u001b[39m\u001b[36mcatch\u001b[39m(() \u001b[33m=>\u001b[39m {})\u001b[33m;\u001b[39m\n \u001b[90m 34 |\u001b[39m   }\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\helpers\\authPages.js",
+                            "column": 21,
+                            "line": 31
+                          },
+                          "message": "TimeoutError: page.goto: Timeout 20000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://apps.bizedgeapp.com/\", waiting until \"load\"\u001b[22m\n\n\n\u001b[90m   at \u001b[39mhelpers\\authPages.js:31\n\n\u001b[0m \u001b[90m 29 |\u001b[39m\n \u001b[90m 30 |\u001b[39m   \u001b[36masync\u001b[39m goto() {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 31 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mgoto(\u001b[32m'/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 32 |\u001b[39m     \u001b[90m// Some SPAs redirect /  →  /login, wait for either\u001b[39m\n \u001b[90m 33 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mwaitForURL(\u001b[35m/login|signin|auth/\u001b[39m\u001b[33m,\u001b[39m { timeout\u001b[33m:\u001b[39m \u001b[35m10\u001b[39m_000 })\u001b[33m.\u001b[39m\u001b[36mcatch\u001b[39m(() \u001b[33m=>\u001b[39m {})\u001b[33m;\u001b[39m\n \u001b[90m 34 |\u001b[39m   }\u001b[0m\n\u001b[2m    at LoginPage.goto (C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\helpers\\authPages.js:31:21)\u001b[22m\n\u001b[2m    at fn (C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\login.spec.js:160:16)\u001b[22m\n\u001b[2m    at run (C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\login.spec.js:22:13)\u001b[22m\n\u001b[2m    at C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\login.spec.js:158:11\u001b[22m"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "\n────────────────────────────────────────────────────────────\n"
+                        },
+                        {
+                          "text": "  🔔  BIZEDGE TEST NOTIFICATION\n"
+                        },
+                        {
+                          "text": "────────────────────────────────────────────────────────────\n"
+                        },
+                        {
+                          "text": "  Suite    : BizEdge — Login Suite\n"
+                        },
+                        {
+                          "text": "  Status   : ❌ FAILURES DETECTED\n"
+                        },
+                        {
+                          "text": "  Passed   : 1\n"
+                        },
+                        {
+                          "text": "  Failed   : 1\n"
+                        },
+                        {
+                          "text": "  Duration : 43.78s\n"
+                        },
+                        {
+                          "text": "  Time     : 2026-05-14T13:26:23.827Z\n"
+                        },
+                        {
+                          "text": "\n  Failure Details:\n"
+                        },
+                        {
+                          "text": "  [1] TC-L-08: page.goto: Timeout 20000ms exceeded.\n"
+                        },
+                        {
+                          "text": "────────────────────────────────────────────────────────────\n\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-14T13:26:00.774Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\login-BizEdge-Login-TC-L-08-Forgot-password-link-is-present-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\login-BizEdge-Login-TC-L-08-Forgot-password-link-is-present-chromium\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\login-BizEdge-Login-TC-L-08-Forgot-password-link-is-present-chromium\\error-context.md"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\login-BizEdge-Login-TC-L-08-Forgot-password-link-is-present-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\helpers\\authPages.js",
+                        "column": 21,
+                        "line": 31
+                      }
+                    },
+                    {
+                      "workerIndex": 21,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 22657,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "✔ TC-L-08 — Forgot password link is present\n"
+                        },
+                        {
+                          "text": "\n────────────────────────────────────────────────────────────\n"
+                        },
+                        {
+                          "text": "  🔔  BIZEDGE TEST NOTIFICATION\n"
+                        },
+                        {
+                          "text": "────────────────────────────────────────────────────────────\n"
+                        },
+                        {
+                          "text": "  Suite    : BizEdge — Login Suite\n"
+                        },
+                        {
+                          "text": "  Status   : ✅ ALL PASSED\n"
+                        },
+                        {
+                          "text": "  Passed   : 1\n"
+                        },
+                        {
+                          "text": "  Failed   : 0\n"
+                        },
+                        {
+                          "text": "  Duration : 23.39s\n"
+                        },
+                        {
+                          "text": "  Time     : 2026-05-14T13:26:48.410Z\n"
+                        },
+                        {
+                          "text": "────────────────────────────────────────────────────────────\n\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 1,
+                      "startTime": "2026-05-14T13:26:25.036Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\login-BizEdge-Login-TC-L-08-Forgot-password-link-is-present-chromium-retry1\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "flaky"
+                }
+              ],
+              "id": "badc1754af1944f68b2b-5decf9332e18d03eb8e3",
+              "file": "login.spec.js",
+              "line": 157,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "signup.spec.js",
+      "file": "signup.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "BizEdge Signup",
+          "file": "signup.spec.js",
+          "line": 20,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-S-01 | Signup page loads correctly",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 22248,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "✔ TC-S-01 — Signup form elements are visible\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-14T13:19:39.924Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "66d8a20249bb48b38a0e-946e6cf6c23f2b90f87e",
+              "file": "signup.spec.js",
+              "line": 34,
+              "column": 3
+            },
+            {
+              "title": "TC-S-02 | Successful signup with valid details",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "failed",
+                      "duration": 26494,
+                      "error": {
+                        "message": "TimeoutError: page.goto: Timeout 20000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://apps.bizedgeapp.com/\", waiting until \"load\"\u001b[22m\n",
+                        "stack": "TimeoutError: page.goto: Timeout 20000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://apps.bizedgeapp.com/\", waiting until \"load\"\u001b[22m\n\n    at SignupPage.goto (C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\helpers\\authPages.js:82:21)\n    at fn (C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\signup.spec.js:52:16)\n    at run (C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\signup.spec.js:24:13)\n    at C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\signup.spec.js:50:11",
+                        "location": {
+                          "file": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\helpers\\authPages.js",
+                          "column": 21,
+                          "line": 82
+                        },
+                        "snippet": "\u001b[90m   at \u001b[39mhelpers\\authPages.js:82\n\n\u001b[0m \u001b[90m 80 |\u001b[39m\n \u001b[90m 81 |\u001b[39m   \u001b[36masync\u001b[39m goto() {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 82 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mgoto(\u001b[32m'/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 83 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mwaitForURL(\u001b[35m/login|signin|auth/\u001b[39m\u001b[33m,\u001b[39m { timeout\u001b[33m:\u001b[39m \u001b[35m10\u001b[39m_000 })\u001b[33m.\u001b[39m\u001b[36mcatch\u001b[39m(() \u001b[33m=>\u001b[39m {})\u001b[33m;\u001b[39m\n \u001b[90m 84 |\u001b[39m     \u001b[90m// Navigate from login page to signup\u001b[39m\n \u001b[90m 85 |\u001b[39m     \u001b[36mconst\u001b[39m signupLink \u001b[33m=\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\helpers\\authPages.js",
+                            "column": 21,
+                            "line": 82
+                          },
+                          "message": "TimeoutError: page.goto: Timeout 20000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://apps.bizedgeapp.com/\", waiting until \"load\"\u001b[22m\n\n\n\u001b[90m   at \u001b[39mhelpers\\authPages.js:82\n\n\u001b[0m \u001b[90m 80 |\u001b[39m\n \u001b[90m 81 |\u001b[39m   \u001b[36masync\u001b[39m goto() {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 82 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mgoto(\u001b[32m'/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 83 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mwaitForURL(\u001b[35m/login|signin|auth/\u001b[39m\u001b[33m,\u001b[39m { timeout\u001b[33m:\u001b[39m \u001b[35m10\u001b[39m_000 })\u001b[33m.\u001b[39m\u001b[36mcatch\u001b[39m(() \u001b[33m=>\u001b[39m {})\u001b[33m;\u001b[39m\n \u001b[90m 84 |\u001b[39m     \u001b[90m// Navigate from login page to signup\u001b[39m\n \u001b[90m 85 |\u001b[39m     \u001b[36mconst\u001b[39m signupLink \u001b[33m=\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[0m\n\u001b[2m    at SignupPage.goto (C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\helpers\\authPages.js:82:21)\u001b[22m\n\u001b[2m    at fn (C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\signup.spec.js:52:16)\u001b[22m\n\u001b[2m    at run (C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\signup.spec.js:24:13)\u001b[22m\n\u001b[2m    at C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\signup.spec.js:50:11\u001b[22m"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "\n────────────────────────────────────────────────────────────\n"
+                        },
+                        {
+                          "text": "  🔔  BIZEDGE TEST NOTIFICATION\n"
+                        },
+                        {
+                          "text": "────────────────────────────────────────────────────────────\n"
+                        },
+                        {
+                          "text": "  Suite    : BizEdge — Signup Suite\n"
+                        },
+                        {
+                          "text": "  Status   : ❌ FAILURES DETECTED\n"
+                        },
+                        {
+                          "text": "  Passed   : 1\n"
+                        },
+                        {
+                          "text": "  Failed   : 1\n"
+                        },
+                        {
+                          "text": "  Duration : 50.97s\n"
+                        },
+                        {
+                          "text": "  Time     : 2026-05-14T13:20:30.855Z\n"
+                        },
+                        {
+                          "text": "\n  Failure Details:\n"
+                        },
+                        {
+                          "text": "  [1] TC-S-02: page.goto: Timeout 20000ms exceeded.\n"
+                        },
+                        {
+                          "text": "────────────────────────────────────────────────────────────\n\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-14T13:20:03.971Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\signup-BizEdge-Signup-TC-S-d96d8-l-signup-with-valid-details-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\signup-BizEdge-Signup-TC-S-d96d8-l-signup-with-valid-details-chromium\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\signup-BizEdge-Signup-TC-S-d96d8-l-signup-with-valid-details-chromium\\error-context.md"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\signup-BizEdge-Signup-TC-S-d96d8-l-signup-with-valid-details-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\helpers\\authPages.js",
+                        "column": 21,
+                        "line": 82
+                      }
+                    },
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 1,
+                      "status": "failed",
+                      "duration": 25260,
+                      "error": {
+                        "message": "TimeoutError: page.goto: Timeout 20000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://apps.bizedgeapp.com/\", waiting until \"load\"\u001b[22m\n",
+                        "stack": "TimeoutError: page.goto: Timeout 20000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://apps.bizedgeapp.com/\", waiting until \"load\"\u001b[22m\n\n    at SignupPage.goto (C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\helpers\\authPages.js:82:21)\n    at fn (C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\signup.spec.js:52:16)\n    at run (C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\signup.spec.js:24:13)\n    at C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\signup.spec.js:50:11",
+                        "location": {
+                          "file": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\helpers\\authPages.js",
+                          "column": 21,
+                          "line": 82
+                        },
+                        "snippet": "\u001b[90m   at \u001b[39mhelpers\\authPages.js:82\n\n\u001b[0m \u001b[90m 80 |\u001b[39m\n \u001b[90m 81 |\u001b[39m   \u001b[36masync\u001b[39m goto() {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 82 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mgoto(\u001b[32m'/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 83 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mwaitForURL(\u001b[35m/login|signin|auth/\u001b[39m\u001b[33m,\u001b[39m { timeout\u001b[33m:\u001b[39m \u001b[35m10\u001b[39m_000 })\u001b[33m.\u001b[39m\u001b[36mcatch\u001b[39m(() \u001b[33m=>\u001b[39m {})\u001b[33m;\u001b[39m\n \u001b[90m 84 |\u001b[39m     \u001b[90m// Navigate from login page to signup\u001b[39m\n \u001b[90m 85 |\u001b[39m     \u001b[36mconst\u001b[39m signupLink \u001b[33m=\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\helpers\\authPages.js",
+                            "column": 21,
+                            "line": 82
+                          },
+                          "message": "TimeoutError: page.goto: Timeout 20000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://apps.bizedgeapp.com/\", waiting until \"load\"\u001b[22m\n\n\n\u001b[90m   at \u001b[39mhelpers\\authPages.js:82\n\n\u001b[0m \u001b[90m 80 |\u001b[39m\n \u001b[90m 81 |\u001b[39m   \u001b[36masync\u001b[39m goto() {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 82 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mgoto(\u001b[32m'/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 83 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mwaitForURL(\u001b[35m/login|signin|auth/\u001b[39m\u001b[33m,\u001b[39m { timeout\u001b[33m:\u001b[39m \u001b[35m10\u001b[39m_000 })\u001b[33m.\u001b[39m\u001b[36mcatch\u001b[39m(() \u001b[33m=>\u001b[39m {})\u001b[33m;\u001b[39m\n \u001b[90m 84 |\u001b[39m     \u001b[90m// Navigate from login page to signup\u001b[39m\n \u001b[90m 85 |\u001b[39m     \u001b[36mconst\u001b[39m signupLink \u001b[33m=\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[0m\n\u001b[2m    at SignupPage.goto (C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\helpers\\authPages.js:82:21)\u001b[22m\n\u001b[2m    at fn (C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\signup.spec.js:52:16)\u001b[22m\n\u001b[2m    at run (C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\signup.spec.js:24:13)\u001b[22m\n\u001b[2m    at C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\signup.spec.js:50:11\u001b[22m"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "\n────────────────────────────────────────────────────────────\n"
+                        },
+                        {
+                          "text": "  🔔  BIZEDGE TEST NOTIFICATION\n"
+                        },
+                        {
+                          "text": "────────────────────────────────────────────────────────────\n"
+                        },
+                        {
+                          "text": "  Suite    : BizEdge — Signup Suite\n"
+                        },
+                        {
+                          "text": "  Status   : ❌ FAILURES DETECTED\n"
+                        },
+                        {
+                          "text": "  Passed   : 0\n"
+                        },
+                        {
+                          "text": "  Failed   : 1\n"
+                        },
+                        {
+                          "text": "  Duration : 26.29s\n"
+                        },
+                        {
+                          "text": "  Time     : 2026-05-14T13:20:58.798Z\n"
+                        },
+                        {
+                          "text": "\n  Failure Details:\n"
+                        },
+                        {
+                          "text": "  [1] TC-S-02: page.goto: Timeout 20000ms exceeded.\n"
+                        },
+                        {
+                          "text": "────────────────────────────────────────────────────────────\n\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 1,
+                      "startTime": "2026-05-14T13:20:32.529Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\signup-BizEdge-Signup-TC-S-d96d8-l-signup-with-valid-details-chromium-retry1\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\signup-BizEdge-Signup-TC-S-d96d8-l-signup-with-valid-details-chromium-retry1\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\signup-BizEdge-Signup-TC-S-d96d8-l-signup-with-valid-details-chromium-retry1\\error-context.md"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\signup-BizEdge-Signup-TC-S-d96d8-l-signup-with-valid-details-chromium-retry1\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\signup-BizEdge-Signup-TC-S-d96d8-l-signup-with-valid-details-chromium-retry1\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\helpers\\authPages.js",
+                        "column": 21,
+                        "line": 82
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "66d8a20249bb48b38a0e-09a19e234c9d09bb13a6",
+              "file": "signup.spec.js",
+              "line": 49,
+              "column": 3
+            },
+            {
+              "title": "TC-S-03 | Signup fails with already-registered email",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 21371,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "✔ TC-S-03 — Duplicate email correctly rejected\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-14T13:21:05.950Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "66d8a20249bb48b38a0e-0da575c3ae04777a6ed3",
+              "file": "signup.spec.js",
+              "line": 81,
+              "column": 3
+            },
+            {
+              "title": "TC-S-04 | Signup fails when form is empty",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 1,
+                      "status": "failed",
+                      "duration": 27940,
+                      "error": {
+                        "message": "TimeoutError: page.goto: Timeout 20000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://apps.bizedgeapp.com/\", waiting until \"load\"\u001b[22m\n",
+                        "stack": "TimeoutError: page.goto: Timeout 20000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://apps.bizedgeapp.com/\", waiting until \"load\"\u001b[22m\n\n    at SignupPage.goto (C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\helpers\\authPages.js:82:21)\n    at fn (C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\signup.spec.js:112:16)\n    at run (C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\signup.spec.js:24:13)\n    at C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\signup.spec.js:110:11",
+                        "location": {
+                          "file": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\helpers\\authPages.js",
+                          "column": 21,
+                          "line": 82
+                        },
+                        "snippet": "\u001b[90m   at \u001b[39mhelpers\\authPages.js:82\n\n\u001b[0m \u001b[90m 80 |\u001b[39m\n \u001b[90m 81 |\u001b[39m   \u001b[36masync\u001b[39m goto() {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 82 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mgoto(\u001b[32m'/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 83 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mwaitForURL(\u001b[35m/login|signin|auth/\u001b[39m\u001b[33m,\u001b[39m { timeout\u001b[33m:\u001b[39m \u001b[35m10\u001b[39m_000 })\u001b[33m.\u001b[39m\u001b[36mcatch\u001b[39m(() \u001b[33m=>\u001b[39m {})\u001b[33m;\u001b[39m\n \u001b[90m 84 |\u001b[39m     \u001b[90m// Navigate from login page to signup\u001b[39m\n \u001b[90m 85 |\u001b[39m     \u001b[36mconst\u001b[39m signupLink \u001b[33m=\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\helpers\\authPages.js",
+                            "column": 21,
+                            "line": 82
+                          },
+                          "message": "TimeoutError: page.goto: Timeout 20000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://apps.bizedgeapp.com/\", waiting until \"load\"\u001b[22m\n\n\n\u001b[90m   at \u001b[39mhelpers\\authPages.js:82\n\n\u001b[0m \u001b[90m 80 |\u001b[39m\n \u001b[90m 81 |\u001b[39m   \u001b[36masync\u001b[39m goto() {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 82 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mgoto(\u001b[32m'/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 83 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mwaitForURL(\u001b[35m/login|signin|auth/\u001b[39m\u001b[33m,\u001b[39m { timeout\u001b[33m:\u001b[39m \u001b[35m10\u001b[39m_000 })\u001b[33m.\u001b[39m\u001b[36mcatch\u001b[39m(() \u001b[33m=>\u001b[39m {})\u001b[33m;\u001b[39m\n \u001b[90m 84 |\u001b[39m     \u001b[90m// Navigate from login page to signup\u001b[39m\n \u001b[90m 85 |\u001b[39m     \u001b[36mconst\u001b[39m signupLink \u001b[33m=\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[0m\n\u001b[2m    at SignupPage.goto (C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\helpers\\authPages.js:82:21)\u001b[22m\n\u001b[2m    at fn (C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\signup.spec.js:112:16)\u001b[22m\n\u001b[2m    at run (C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\signup.spec.js:24:13)\u001b[22m\n\u001b[2m    at C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\signup.spec.js:110:11\u001b[22m"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "\n────────────────────────────────────────────────────────────\n"
+                        },
+                        {
+                          "text": "  🔔  BIZEDGE TEST NOTIFICATION\n"
+                        },
+                        {
+                          "text": "────────────────────────────────────────────────────────────\n"
+                        },
+                        {
+                          "text": "  Suite    : BizEdge — Signup Suite\n"
+                        },
+                        {
+                          "text": "  Status   : ❌ FAILURES DETECTED\n"
+                        },
+                        {
+                          "text": "  Passed   : 1\n"
+                        },
+                        {
+                          "text": "  Failed   : 1\n"
+                        },
+                        {
+                          "text": "  Duration : 50.13s\n"
+                        },
+                        {
+                          "text": "  Time     : 2026-05-14T13:21:56.061Z\n"
+                        },
+                        {
+                          "text": "\n  Failure Details:\n"
+                        },
+                        {
+                          "text": "  [1] TC-S-04: page.goto: Timeout 20000ms exceeded.\n"
+                        },
+                        {
+                          "text": "────────────────────────────────────────────────────────────\n\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-14T13:21:27.946Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\signup-BizEdge-Signup-TC-S-68c9f-up-fails-when-form-is-empty-chromium\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\signup-BizEdge-Signup-TC-S-68c9f-up-fails-when-form-is-empty-chromium\\error-context.md"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\signup-BizEdge-Signup-TC-S-68c9f-up-fails-when-form-is-empty-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\helpers\\authPages.js",
+                        "column": 21,
+                        "line": 82
+                      }
+                    },
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 1,
+                      "status": "timedOut",
+                      "duration": 32974,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                        },
+                        {
+                          "location": {
+                            "file": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\signup.spec.js",
+                            "column": 34,
+                            "line": 114
+                          },
+                          "message": "Error: locator.click: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: /sign\\s*up|register|create\\s*account|get\\s*started/i }).first()\u001b[22m\n\u001b[2m    - locator resolved to <button disabled type=\"submit\" class=\"space-x-2 inline-flex items-center justify-center whitespace-nowrap rounded-[8px] font-semibold ring-offset-background transition-all duration-200 outline-none focus:outline-none focus-visible:outline-none focus-visible:ring-0 focus-visible:ring-offset-0 active:outline-none disabled:cursor-not-allowed bg-bizedge-black-grey text-bizedge-black-darker border-0 cursor-not-allowed h-[48px] px-[20px] text-sm w-full\">…</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not enabled\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not enabled\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    24 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is not enabled\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n\n\n\u001b[0m \u001b[90m 112 |\u001b[39m       \u001b[36mawait\u001b[39m sp\u001b[33m.\u001b[39mgoto()\u001b[33m;\u001b[39m\n \u001b[90m 113 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 114 |\u001b[39m       \u001b[36mawait\u001b[39m sp\u001b[33m.\u001b[39msubmitBtn\u001b[33m.\u001b[39mfirst()\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                  \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 115 |\u001b[39m       \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForTimeout(\u001b[35m1500\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 116 |\u001b[39m\n \u001b[90m 117 |\u001b[39m       \u001b[36mconst\u001b[39m url         \u001b[33m=\u001b[39m page\u001b[33m.\u001b[39murl()\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\signup.spec.js:114:34\u001b[22m\n\u001b[2m    at run (C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\signup.spec.js:24:7)\u001b[22m\n\u001b[2m    at C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\signup.spec.js:110:5\u001b[22m"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "\n────────────────────────────────────────────────────────────\n"
+                        },
+                        {
+                          "text": "  🔔  BIZEDGE TEST NOTIFICATION\n"
+                        },
+                        {
+                          "text": "────────────────────────────────────────────────────────────\n"
+                        },
+                        {
+                          "text": "  Suite    : BizEdge — Signup Suite\n"
+                        },
+                        {
+                          "text": "  Status   : ❌ FAILURES DETECTED\n"
+                        },
+                        {
+                          "text": "  Passed   : 0\n"
+                        },
+                        {
+                          "text": "  Failed   : 1\n"
+                        },
+                        {
+                          "text": "  Duration : 33.91s\n"
+                        },
+                        {
+                          "text": "  Time     : 2026-05-14T13:22:33.260Z\n"
+                        },
+                        {
+                          "text": "\n  Failure Details:\n"
+                        },
+                        {
+                          "text": "  [1] TC-S-04: locator.click: Test timeout of 30000ms exceeded.\n"
+                        },
+                        {
+                          "text": "────────────────────────────────────────────────────────────\n\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 1,
+                      "startTime": "2026-05-14T13:21:59.372Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\signup-BizEdge-Signup-TC-S-68c9f-up-fails-when-form-is-empty-chromium-retry1\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\signup-BizEdge-Signup-TC-S-68c9f-up-fails-when-form-is-empty-chromium-retry1\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\signup-BizEdge-Signup-TC-S-68c9f-up-fails-when-form-is-empty-chromium-retry1\\error-context.md"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\signup-BizEdge-Signup-TC-S-68c9f-up-fails-when-form-is-empty-chromium-retry1\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\signup-BizEdge-Signup-TC-S-68c9f-up-fails-when-form-is-empty-chromium-retry1\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "66d8a20249bb48b38a0e-aba009f142d855b77540",
+              "file": "signup.spec.js",
+              "line": 109,
+              "column": 3
+            },
+            {
+              "title": "TC-S-05 | Signup fails with invalid email format",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 8,
+                      "parallelIndex": 1,
+                      "status": "timedOut",
+                      "duration": 30679,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                        },
+                        {
+                          "location": {
+                            "file": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\signup.spec.js",
+                            "column": 34,
+                            "line": 144
+                          },
+                          "message": "Error: locator.click: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: /sign\\s*up|register|create\\s*account|get\\s*started/i }).first()\u001b[22m\n\u001b[2m    - locator resolved to <button disabled type=\"submit\" class=\"space-x-2 inline-flex items-center justify-center whitespace-nowrap rounded-[8px] font-semibold ring-offset-background transition-all duration-200 outline-none focus:outline-none focus-visible:outline-none focus-visible:ring-0 focus-visible:ring-offset-0 active:outline-none disabled:cursor-not-allowed bg-bizedge-black-grey text-bizedge-black-darker border-0 cursor-not-allowed h-[48px] px-[20px] text-sm w-full\">…</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not enabled\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not enabled\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    24 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is not enabled\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n\n\n\u001b[0m \u001b[90m 142 |\u001b[39m       })\u001b[33m;\u001b[39m\n \u001b[90m 143 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 144 |\u001b[39m       \u001b[36mawait\u001b[39m sp\u001b[33m.\u001b[39msubmitBtn\u001b[33m.\u001b[39mfirst()\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                  \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 145 |\u001b[39m       \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForTimeout(\u001b[35m1500\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 146 |\u001b[39m\n \u001b[90m 147 |\u001b[39m       \u001b[36mconst\u001b[39m url         \u001b[33m=\u001b[39m page\u001b[33m.\u001b[39murl()\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\signup.spec.js:144:34\u001b[22m\n\u001b[2m    at run (C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\signup.spec.js:24:7)\u001b[22m\n\u001b[2m    at C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\signup.spec.js:132:5\u001b[22m"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "\n────────────────────────────────────────────────────────────\n"
+                        },
+                        {
+                          "text": "  🔔  BIZEDGE TEST NOTIFICATION\n"
+                        },
+                        {
+                          "text": "────────────────────────────────────────────────────────────\n"
+                        },
+                        {
+                          "text": "  Suite    : BizEdge — Signup Suite\n"
+                        },
+                        {
+                          "text": "  Status   : ❌ FAILURES DETECTED\n"
+                        },
+                        {
+                          "text": "  Passed   : 0\n"
+                        },
+                        {
+                          "text": "  Failed   : 1\n"
+                        },
+                        {
+                          "text": "  Duration : 31.48s\n"
+                        },
+                        {
+                          "text": "  Time     : 2026-05-14T13:23:07.485Z\n"
+                        },
+                        {
+                          "text": "\n  Failure Details:\n"
+                        },
+                        {
+                          "text": "  [1] TC-S-05: locator.click: Test timeout of 30000ms exceeded.\n"
+                        },
+                        {
+                          "text": "────────────────────────────────────────────────────────────\n\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-14T13:22:36.023Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\signup-BizEdge-Signup-TC-S-9e4c3-s-with-invalid-email-format-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\signup-BizEdge-Signup-TC-S-9e4c3-s-with-invalid-email-format-chromium\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\signup-BizEdge-Signup-TC-S-9e4c3-s-with-invalid-email-format-chromium\\error-context.md"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\signup-BizEdge-Signup-TC-S-9e4c3-s-with-invalid-email-format-chromium\\error-context.md"
+                        }
+                      ]
+                    },
+                    {
+                      "workerIndex": 10,
+                      "parallelIndex": 1,
+                      "status": "timedOut",
+                      "duration": 30995,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                        },
+                        {
+                          "location": {
+                            "file": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\signup.spec.js",
+                            "column": 34,
+                            "line": 144
+                          },
+                          "message": "Error: locator.click: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: /sign\\s*up|register|create\\s*account|get\\s*started/i }).first()\u001b[22m\n\u001b[2m    - locator resolved to <button disabled type=\"submit\" class=\"space-x-2 inline-flex items-center justify-center whitespace-nowrap rounded-[8px] font-semibold ring-offset-background transition-all duration-200 outline-none focus:outline-none focus-visible:outline-none focus-visible:ring-0 focus-visible:ring-offset-0 active:outline-none disabled:cursor-not-allowed bg-bizedge-black-grey text-bizedge-black-darker border-0 cursor-not-allowed h-[48px] px-[20px] text-sm w-full\">…</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not enabled\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not enabled\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    23 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m       - element is not enabled\u001b[22m\n\u001b[2m     - retrying click action\u001b[22m\n\u001b[2m       - waiting 500ms\u001b[22m\n\n\n\u001b[0m \u001b[90m 142 |\u001b[39m       })\u001b[33m;\u001b[39m\n \u001b[90m 143 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 144 |\u001b[39m       \u001b[36mawait\u001b[39m sp\u001b[33m.\u001b[39msubmitBtn\u001b[33m.\u001b[39mfirst()\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                  \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 145 |\u001b[39m       \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForTimeout(\u001b[35m1500\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 146 |\u001b[39m\n \u001b[90m 147 |\u001b[39m       \u001b[36mconst\u001b[39m url         \u001b[33m=\u001b[39m page\u001b[33m.\u001b[39murl()\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\signup.spec.js:144:34\u001b[22m\n\u001b[2m    at run (C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\signup.spec.js:24:7)\u001b[22m\n\u001b[2m    at C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\signup.spec.js:132:5\u001b[22m"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "\n────────────────────────────────────────────────────────────\n"
+                        },
+                        {
+                          "text": "  🔔  BIZEDGE TEST NOTIFICATION\n"
+                        },
+                        {
+                          "text": "────────────────────────────────────────────────────────────\n"
+                        },
+                        {
+                          "text": "  Suite    : BizEdge — Signup Suite\n"
+                        },
+                        {
+                          "text": "  Status   : ❌ FAILURES DETECTED\n"
+                        },
+                        {
+                          "text": "  Passed   : 0\n"
+                        },
+                        {
+                          "text": "  Failed   : 1\n"
+                        },
+                        {
+                          "text": "  Duration : 31.81s\n"
+                        },
+                        {
+                          "text": "  Time     : 2026-05-14T13:23:42.176Z\n"
+                        },
+                        {
+                          "text": "\n  Failure Details:\n"
+                        },
+                        {
+                          "text": "  [1] TC-S-05: locator.click: Test timeout of 30000ms exceeded.\n"
+                        },
+                        {
+                          "text": "────────────────────────────────────────────────────────────\n\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 1,
+                      "startTime": "2026-05-14T13:23:10.389Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\signup-BizEdge-Signup-TC-S-9e4c3-s-with-invalid-email-format-chromium-retry1\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\signup-BizEdge-Signup-TC-S-9e4c3-s-with-invalid-email-format-chromium-retry1\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\signup-BizEdge-Signup-TC-S-9e4c3-s-with-invalid-email-format-chromium-retry1\\error-context.md"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\signup-BizEdge-Signup-TC-S-9e4c3-s-with-invalid-email-format-chromium-retry1\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\signup-BizEdge-Signup-TC-S-9e4c3-s-with-invalid-email-format-chromium-retry1\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "66d8a20249bb48b38a0e-e36fab0e4e4faf69b9ee",
+              "file": "signup.spec.js",
+              "line": 131,
+              "column": 3
+            },
+            {
+              "title": "TC-S-06 | Signup fails with weak password",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 13,
+                      "parallelIndex": 1,
+                      "status": "timedOut",
+                      "duration": 30650,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                        },
+                        {
+                          "location": {
+                            "file": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\signup.spec.js",
+                            "column": 34,
+                            "line": 174
+                          },
+                          "message": "Error: locator.click: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: /sign\\s*up|register|create\\s*account|get\\s*started/i }).first()\u001b[22m\n\u001b[2m    - locator resolved to <button disabled type=\"submit\" class=\"space-x-2 inline-flex items-center justify-center whitespace-nowrap rounded-[8px] font-semibold ring-offset-background transition-all duration-200 outline-none focus:outline-none focus-visible:outline-none focus-visible:ring-0 focus-visible:ring-offset-0 active:outline-none disabled:cursor-not-allowed bg-bizedge-black-grey text-bizedge-black-darker border-0 cursor-not-allowed h-[48px] px-[20px] text-sm w-full\">…</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not enabled\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not enabled\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    5 × waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m      - element is not enabled\u001b[22m\n\u001b[2m    - retrying click action\u001b[22m\n\u001b[2m      - waiting 500ms\u001b[22m\n\n\n\u001b[0m \u001b[90m 172 |\u001b[39m       })\u001b[33m;\u001b[39m\n \u001b[90m 173 |\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 174 |\u001b[39m       \u001b[36mawait\u001b[39m sp\u001b[33m.\u001b[39msubmitBtn\u001b[33m.\u001b[39mfirst()\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                  \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 175 |\u001b[39m       \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mwaitForTimeout(\u001b[35m1500\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 176 |\u001b[39m\n \u001b[90m 177 |\u001b[39m       \u001b[36mconst\u001b[39m url         \u001b[33m=\u001b[39m page\u001b[33m.\u001b[39murl()\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\signup.spec.js:174:34\u001b[22m\n\u001b[2m    at run (C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\signup.spec.js:24:7)\u001b[22m\n\u001b[2m    at C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\signup.spec.js:162:5\u001b[22m"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "\n────────────────────────────────────────────────────────────\n"
+                        },
+                        {
+                          "text": "  🔔  BIZEDGE TEST NOTIFICATION\n"
+                        },
+                        {
+                          "text": "────────────────────────────────────────────────────────────\n"
+                        },
+                        {
+                          "text": "  Suite    : BizEdge — Signup Suite\n"
+                        },
+                        {
+                          "text": "  Status   : ❌ FAILURES DETECTED\n"
+                        },
+                        {
+                          "text": "  Passed   : 0\n"
+                        },
+                        {
+                          "text": "  Failed   : 1\n"
+                        },
+                        {
+                          "text": "  Duration : 31.25s\n"
+                        },
+                        {
+                          "text": "  Time     : 2026-05-14T13:24:15.835Z\n"
+                        },
+                        {
+                          "text": "\n  Failure Details:\n"
+                        },
+                        {
+                          "text": "  [1] TC-S-06: locator.click: Test timeout of 30000ms exceeded.\n"
+                        },
+                        {
+                          "text": "────────────────────────────────────────────────────────────\n\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-14T13:23:44.601Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\signup-BizEdge-Signup-TC-S-eb2ad-up-fails-with-weak-password-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\signup-BizEdge-Signup-TC-S-eb2ad-up-fails-with-weak-password-chromium\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\signup-BizEdge-Signup-TC-S-eb2ad-up-fails-with-weak-password-chromium\\error-context.md"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\signup-BizEdge-Signup-TC-S-eb2ad-up-fails-with-weak-password-chromium\\error-context.md"
+                        }
+                      ]
+                    },
+                    {
+                      "workerIndex": 15,
+                      "parallelIndex": 1,
+                      "status": "failed",
+                      "duration": 24433,
+                      "error": {
+                        "message": "TimeoutError: page.goto: Timeout 20000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://apps.bizedgeapp.com/\", waiting until \"load\"\u001b[22m\n",
+                        "stack": "TimeoutError: page.goto: Timeout 20000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://apps.bizedgeapp.com/\", waiting until \"load\"\u001b[22m\n\n    at SignupPage.goto (C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\helpers\\authPages.js:82:21)\n    at fn (C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\signup.spec.js:164:16)\n    at run (C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\signup.spec.js:24:13)\n    at C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\signup.spec.js:162:11",
+                        "location": {
+                          "file": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\helpers\\authPages.js",
+                          "column": 21,
+                          "line": 82
+                        },
+                        "snippet": "\u001b[90m   at \u001b[39mhelpers\\authPages.js:82\n\n\u001b[0m \u001b[90m 80 |\u001b[39m\n \u001b[90m 81 |\u001b[39m   \u001b[36masync\u001b[39m goto() {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 82 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mgoto(\u001b[32m'/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 83 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mwaitForURL(\u001b[35m/login|signin|auth/\u001b[39m\u001b[33m,\u001b[39m { timeout\u001b[33m:\u001b[39m \u001b[35m10\u001b[39m_000 })\u001b[33m.\u001b[39m\u001b[36mcatch\u001b[39m(() \u001b[33m=>\u001b[39m {})\u001b[33m;\u001b[39m\n \u001b[90m 84 |\u001b[39m     \u001b[90m// Navigate from login page to signup\u001b[39m\n \u001b[90m 85 |\u001b[39m     \u001b[36mconst\u001b[39m signupLink \u001b[33m=\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\helpers\\authPages.js",
+                            "column": 21,
+                            "line": 82
+                          },
+                          "message": "TimeoutError: page.goto: Timeout 20000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://apps.bizedgeapp.com/\", waiting until \"load\"\u001b[22m\n\n\n\u001b[90m   at \u001b[39mhelpers\\authPages.js:82\n\n\u001b[0m \u001b[90m 80 |\u001b[39m\n \u001b[90m 81 |\u001b[39m   \u001b[36masync\u001b[39m goto() {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 82 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mgoto(\u001b[32m'/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 83 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mwaitForURL(\u001b[35m/login|signin|auth/\u001b[39m\u001b[33m,\u001b[39m { timeout\u001b[33m:\u001b[39m \u001b[35m10\u001b[39m_000 })\u001b[33m.\u001b[39m\u001b[36mcatch\u001b[39m(() \u001b[33m=>\u001b[39m {})\u001b[33m;\u001b[39m\n \u001b[90m 84 |\u001b[39m     \u001b[90m// Navigate from login page to signup\u001b[39m\n \u001b[90m 85 |\u001b[39m     \u001b[36mconst\u001b[39m signupLink \u001b[33m=\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[0m\n\u001b[2m    at SignupPage.goto (C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\helpers\\authPages.js:82:21)\u001b[22m\n\u001b[2m    at fn (C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\signup.spec.js:164:16)\u001b[22m\n\u001b[2m    at run (C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\signup.spec.js:24:13)\u001b[22m\n\u001b[2m    at C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\signup.spec.js:162:11\u001b[22m"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "\n────────────────────────────────────────────────────────────\n"
+                        },
+                        {
+                          "text": "  🔔  BIZEDGE TEST NOTIFICATION\n"
+                        },
+                        {
+                          "text": "────────────────────────────────────────────────────────────\n"
+                        },
+                        {
+                          "text": "  Suite    : BizEdge — Signup Suite\n"
+                        },
+                        {
+                          "text": "  Status   : ❌ FAILURES DETECTED\n"
+                        },
+                        {
+                          "text": "  Passed   : 0\n"
+                        },
+                        {
+                          "text": "  Failed   : 1\n"
+                        },
+                        {
+                          "text": "  Duration : 25.13s\n"
+                        },
+                        {
+                          "text": "  Time     : 2026-05-14T13:24:42.661Z\n"
+                        },
+                        {
+                          "text": "\n  Failure Details:\n"
+                        },
+                        {
+                          "text": "  [1] TC-S-06: page.goto: Timeout 20000ms exceeded.\n"
+                        },
+                        {
+                          "text": "────────────────────────────────────────────────────────────\n\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 1,
+                      "startTime": "2026-05-14T13:24:17.549Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\signup-BizEdge-Signup-TC-S-eb2ad-up-fails-with-weak-password-chromium-retry1\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\signup-BizEdge-Signup-TC-S-eb2ad-up-fails-with-weak-password-chromium-retry1\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\signup-BizEdge-Signup-TC-S-eb2ad-up-fails-with-weak-password-chromium-retry1\\error-context.md"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\signup-BizEdge-Signup-TC-S-eb2ad-up-fails-with-weak-password-chromium-retry1\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\signup-BizEdge-Signup-TC-S-eb2ad-up-fails-with-weak-password-chromium-retry1\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\helpers\\authPages.js",
+                        "column": 21,
+                        "line": 82
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "66d8a20249bb48b38a0e-5ab3db4c714d5cf7703f",
+              "file": "signup.spec.js",
+              "line": 161,
+              "column": 3
+            },
+            {
+              "title": "TC-S-07 | Signup fails when passwords do not match",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 17,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 20688,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "⚠ TC-S-07 — No confirm-password field found, skipping\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-14T13:24:45.018Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "66d8a20249bb48b38a0e-f7f5acaf5f5b9579b0c9",
+              "file": "signup.spec.js",
+              "line": 187,
+              "column": 3
+            },
+            {
+              "title": "TC-S-08 | Login link is present on signup page",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 17,
+                      "parallelIndex": 1,
+                      "status": "failed",
+                      "duration": 24574,
+                      "error": {
+                        "message": "TimeoutError: page.goto: Timeout 20000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://apps.bizedgeapp.com/\", waiting until \"load\"\u001b[22m\n",
+                        "stack": "TimeoutError: page.goto: Timeout 20000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://apps.bizedgeapp.com/\", waiting until \"load\"\u001b[22m\n\n    at SignupPage.goto (C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\helpers\\authPages.js:82:21)\n    at fn (C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\signup.spec.js:223:16)\n    at run (C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\signup.spec.js:24:13)\n    at C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\signup.spec.js:221:11",
+                        "location": {
+                          "file": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\helpers\\authPages.js",
+                          "column": 21,
+                          "line": 82
+                        },
+                        "snippet": "\u001b[90m   at \u001b[39mhelpers\\authPages.js:82\n\n\u001b[0m \u001b[90m 80 |\u001b[39m\n \u001b[90m 81 |\u001b[39m   \u001b[36masync\u001b[39m goto() {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 82 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mgoto(\u001b[32m'/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 83 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mwaitForURL(\u001b[35m/login|signin|auth/\u001b[39m\u001b[33m,\u001b[39m { timeout\u001b[33m:\u001b[39m \u001b[35m10\u001b[39m_000 })\u001b[33m.\u001b[39m\u001b[36mcatch\u001b[39m(() \u001b[33m=>\u001b[39m {})\u001b[33m;\u001b[39m\n \u001b[90m 84 |\u001b[39m     \u001b[90m// Navigate from login page to signup\u001b[39m\n \u001b[90m 85 |\u001b[39m     \u001b[36mconst\u001b[39m signupLink \u001b[33m=\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\helpers\\authPages.js",
+                            "column": 21,
+                            "line": 82
+                          },
+                          "message": "TimeoutError: page.goto: Timeout 20000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"https://apps.bizedgeapp.com/\", waiting until \"load\"\u001b[22m\n\n\n\u001b[90m   at \u001b[39mhelpers\\authPages.js:82\n\n\u001b[0m \u001b[90m 80 |\u001b[39m\n \u001b[90m 81 |\u001b[39m   \u001b[36masync\u001b[39m goto() {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 82 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mgoto(\u001b[32m'/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                     \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 83 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mwaitForURL(\u001b[35m/login|signin|auth/\u001b[39m\u001b[33m,\u001b[39m { timeout\u001b[33m:\u001b[39m \u001b[35m10\u001b[39m_000 })\u001b[33m.\u001b[39m\u001b[36mcatch\u001b[39m(() \u001b[33m=>\u001b[39m {})\u001b[33m;\u001b[39m\n \u001b[90m 84 |\u001b[39m     \u001b[90m// Navigate from login page to signup\u001b[39m\n \u001b[90m 85 |\u001b[39m     \u001b[36mconst\u001b[39m signupLink \u001b[33m=\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[0m\n\u001b[2m    at SignupPage.goto (C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\helpers\\authPages.js:82:21)\u001b[22m\n\u001b[2m    at fn (C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\signup.spec.js:223:16)\u001b[22m\n\u001b[2m    at run (C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\signup.spec.js:24:13)\u001b[22m\n\u001b[2m    at C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\signup.spec.js:221:11\u001b[22m"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "\n────────────────────────────────────────────────────────────\n"
+                        },
+                        {
+                          "text": "  🔔  BIZEDGE TEST NOTIFICATION\n"
+                        },
+                        {
+                          "text": "────────────────────────────────────────────────────────────\n"
+                        },
+                        {
+                          "text": "  Suite    : BizEdge — Signup Suite\n"
+                        },
+                        {
+                          "text": "  Status   : ❌ FAILURES DETECTED\n"
+                        },
+                        {
+                          "text": "  Passed   : 2\n"
+                        },
+                        {
+                          "text": "  Failed   : 1\n"
+                        },
+                        {
+                          "text": "  Duration : 46.05s\n"
+                        },
+                        {
+                          "text": "  Time     : 2026-05-14T13:25:31.050Z\n"
+                        },
+                        {
+                          "text": "\n  Failure Details:\n"
+                        },
+                        {
+                          "text": "  [1] TC-S-08: page.goto: Timeout 20000ms exceeded.\n"
+                        },
+                        {
+                          "text": "────────────────────────────────────────────────────────────\n\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-05-14T13:25:06.294Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\signup-BizEdge-Signup-TC-S-186cf-k-is-present-on-signup-page-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\signup-BizEdge-Signup-TC-S-186cf-k-is-present-on-signup-page-chromium\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\signup-BizEdge-Signup-TC-S-186cf-k-is-present-on-signup-page-chromium\\error-context.md"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\signup-BizEdge-Signup-TC-S-186cf-k-is-present-on-signup-page-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\tests\\helpers\\authPages.js",
+                        "column": 21,
+                        "line": 82
+                      }
+                    },
+                    {
+                      "workerIndex": 19,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 30791,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "✔ TC-S-08 — Login link is visible on signup page\n"
+                        },
+                        {
+                          "text": "\n────────────────────────────────────────────────────────────\n"
+                        },
+                        {
+                          "text": "  🔔  BIZEDGE TEST NOTIFICATION\n"
+                        },
+                        {
+                          "text": "────────────────────────────────────────────────────────────\n"
+                        },
+                        {
+                          "text": "  Suite    : BizEdge — Signup Suite\n"
+                        },
+                        {
+                          "text": "  Status   : ✅ ALL PASSED\n"
+                        },
+                        {
+                          "text": "  Passed   : 1\n"
+                        },
+                        {
+                          "text": "  Failed   : 0\n"
+                        },
+                        {
+                          "text": "  Duration : 31.39s\n"
+                        },
+                        {
+                          "text": "  Time     : 2026-05-14T13:26:03.748Z\n"
+                        },
+                        {
+                          "text": "────────────────────────────────────────────────────────────\n\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 1,
+                      "startTime": "2026-05-14T13:25:32.370Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\Delice\\Downloads\\bizedge-tests\\bizedge-tests\\test-results\\signup-BizEdge-Signup-TC-S-186cf-k-is-present-on-signup-page-chromium-retry1\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "flaky"
+                }
+              ],
+              "id": "66d8a20249bb48b38a0e-c59a2571e31bcb7a28e5",
+              "file": "signup.spec.js",
+              "line": 220,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-05-14T13:19:38.846Z",
+    "duration": 430141.509,
+    "expected": 4,
+    "skipped": 0,
+    "unexpected": 8,
+    "flaky": 4
+  }
+}

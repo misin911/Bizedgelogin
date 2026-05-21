@@ -1,0 +1,14 @@
+{
+  "name": "bizedge-tests",
+  "version": "1.0.0",
+  "description": "Playwright E2E tests for BizEdge app — Login & Signup",
+  "scripts": {
+    "test": "playwright test",
+    "test:login": "playwright test tests/login.spec.js",
+    "test:signup": "playwright test tests/signup.spec.js",
+    "test:all": "playwright test --reporter=list"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.44.0"
+  }
+}
